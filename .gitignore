@@ -1,0 +1,6 @@
+# Executável
+*.exe
+# Objetos e artefatos de build
+*.o
+*.obj
+*.out
